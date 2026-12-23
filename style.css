@@ -1,0 +1,154 @@
+/* Оформление новогоднего приглашения. Готовый файл — менять его на занятии не нужно. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px 40px;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f4f8ff;
+  /* запасной цвет и рисунок снега: покажутся, даже если браузер старый и не знает градиентов */
+  background-color: #12306b;
+  background-image: url("snow.png");
+  /* а так браузер покажет снег поверх градиента */
+  background-image: url("snow.png"), linear-gradient(180deg, #0b1d4a, #1d3f86);
+  background-size: 240px 240px, 100% 100%;
+  background-attachment: fixed;
+}
+
+header {
+  max-width: 760px;
+  margin: 24px auto 0;
+  padding: 36px 24px;
+  text-align: center;
+  background: #c8283c;
+  background: linear-gradient(135deg, #b3202e, #e63946);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.4rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+main {
+  max-width: 760px;
+  margin: 24px auto 0;
+}
+
+section {
+  margin-bottom: 20px;
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+}
+
+h2 {
+  margin-top: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffd166;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 260px;
+  margin: 0 auto 16px;
+}
+
+a {
+  color: #8fe3ff;
+}
+
+ul, ol {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+th {
+  color: #ffd166;
+}
+
+label {
+  display: block;
+  margin: 14px 0 4px;
+  font-weight: 600;
+}
+
+label.inline {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 400;
+}
+
+input[type="text"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  color: #10204a;
+  background: #f4f8ff;
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+
+input[type="text"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #ffd166;
+}
+
+button {
+  margin-top: 18px;
+  padding: 12px 24px;
+  font: inherit;
+  font-weight: 700;
+  color: #10204a;
+  background: #ffd166;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffe29a;
+}
+
+footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b9c9ee;
+}
